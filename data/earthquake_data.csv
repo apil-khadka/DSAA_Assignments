@@ -1,0 +1,96 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-11-22T10:46:07.004Z,-24.3316,-176.3814,82.906,4.9,mb,45,123,8.364,0.69,us,us6000ucs1,2026-11-22T11:46:54.040Z,"south of the Fiji Islands",earthquake,13.72,6.563,0.083,45,reviewed,us,us
+2026-11-22T09:08:28.009Z,43.4743,87.9381,10,5.1,mb,57,76,4.535,0.81,us,us6000ucrp,2026-11-22T09:23:23.040Z,"45 km SE of Ürümqi, China",earthquake,9.57,1.875,0.045,158,reviewed,us,us
+2026-11-22T07:54:40.056Z,3.0314,126.3861,43.705,5.4,mb,68,77,4.091,1.07,us,us6000ucrb,2026-11-22T09:59:32.277Z,"224 km NE of Bitung, Indonesia",earthquake,10.77,6.748,0.05,134,reviewed,us,us
+2026-11-22T07:06:58.521Z,4.56,127.5165,5.573,4.9,mb,41,136,3.151,1.04,us,us6000ucr3,2026-11-22T07:25:26.040Z,"246 km ESE of Sarangani, Philippines",earthquake,14.09,4.93,0.096,34,reviewed,us,us
+2026-11-22T05:51:58.624Z,-10.7957,-75.9635,108.134,5,mww,63,87,1.465,0.62,us,us6000ucqu,2026-11-22T16:04:24.922Z,"15 km NNE of Carhuamayo, Peru",earthquake,11.21,7.774,0.103,9,reviewed,us,us
+2026-11-21T23:16:05.571Z,-2.442,140.1129,31.078,4.6,mb,39,60,7.262,0.47,us,us6000ucpj,2026-11-22T02:20:34.983Z,"60 km WNW of Abepura, Indonesia",earthquake,12.98,5.642,0.095,33,reviewed,us,us
+2026-11-21T19:03:04.170Z,-23.0294,-66.519,209.784,4.9,mb,76,57,1.532,1.03,us,us6000ucni,2026-11-21T19:21:42.040Z,"88 km WNW of El Aguilar, Argentina",earthquake,7.88,6.71,0.028,401,reviewed,us,us
+2026-11-21T17:30:44.504Z,34.4089,140.131,65.465,4.6,mb,52,108,2.575,0.67,us,us6000ucn8,2026-11-21T18:00:30.040Z,"68 km SSE of Tateyama, Japan",earthquake,9.38,7.258,0.093,40,reviewed,us,us
+2026-11-21T17:14:21.477Z,8.0091,-80.988,10,4.5,mb,12,143,1.618,0.91,us,us6000ucn2,2026-11-21T19:45:16.040Z,"0 km SSW of La Colorada, Panama",earthquake,7.29,1.944,0.204,7,reviewed,us,us
+2026-11-21T15:00:13.140Z,18.3416,-68.8265,104,4.6,md,28,175,0.4773,0.44,pr,pr2026325000,2026-11-21T20:02:36.912Z,"18 km ESE of La Romana, Dominican Republic",earthquake,2,1.61,0.17,13,reviewed,pr,pr
+2026-11-21T10:45:33.230Z,37.1958,96.6398,10,5.9,mb,99,36,5.815,0.63,us,us6000ucly,2026-11-22T10:52:49.837Z,"238 km SW of Yanglong, China",earthquake,5.29,1.73,0.043,196,reviewed,us,us
+2026-11-21T10:09:05.474Z,34.0109,140.2109,10,5.2,mb,37,117,2.84,1.08,us,us6000ucky,2026-11-21T11:17:36.040Z,"112 km SSE of Tateyama, Japan",earthquake,10.82,1.889,0.11,27,reviewed,us,us
+2026-11-21T09:42:09.120Z,-7.7324,127.5407,132.055,6.8,mww,106,21,6.186,1.13,us,us6000ucij,2026-11-22T10:46:43.086Z,"105 km NE of Lospalos, Timor Leste",earthquake,7.26,5.297,0.033,87,reviewed,us,us
+2026-11-21T07:20:44.218Z,-17.1789,168.0998,43.228,4.9,mb,23,146,4.925,0.65,us,us6000uci2,2026-11-21T07:35:51.040Z,"65 km NNW of Port-Vila, Vanuatu",earthquake,11.62,6.633,0.135,17,reviewed,us,us
+2026-11-21T05:12:04.898Z,-10.913,-76.0308,110.928,5,mb,42,87,1.332,0.66,us,us6000uchd,2026-11-22T13:31:50.262Z,"0 km NE of Carhuamayo, Peru",earthquake,9.73,10.788,0.053,112,reviewed,us,us
+2026-11-21T02:24:37.289Z,58.5457,-31.857,10,4.9,mb,35,123,7.313,0.61,us,us6000ucgj,2026-11-21T02:40:24.040Z,"Reykjanes Ridge",earthquake,10.45,1.94,0.079,50,reviewed,us,us
+2026-11-21T01:26:19.109Z,58.3017,-31.7606,10,4.9,mb,41,89,7.471,0.81,us,us6000ucga,2026-11-21T01:46:29.040Z,"Reykjanes Ridge",earthquake,9.81,1.912,0.073,59,reviewed,us,us
+2026-11-21T01:24:09.274Z,-22.2307,-68.6409,120.01,4.7,mwr,29,52,0.706,1.11,us,us6000ucg8,2026-11-21T01:34:16.040Z,"38 km NE of Calama, Chile",earthquake,3.74,5.594,0.08,15,reviewed,us,us
+2026-11-21T00:09:19.667Z,-10.8548,-75.9779,107.991,6.7,mww,74,65,1.409,0.68,us,us6000ucfm,2026-11-22T16:42:46.146Z,"9 km NE of Carhuamayo, Peru",earthquake,9.83,6.7,0.042,54,reviewed,us,us
+2026-11-20T22:34:39.096Z,-20.3204,-173.4099,10,4.9,mb,33,110,3.504,1.39,us,us6000ucf0,2026-11-20T22:58:24.040Z,"113 km ESE of Pangai, Tonga",earthquake,6.3,1.866,0.108,27,reviewed,us,us
+2026-11-20T17:53:15.442Z,-14.835,167.29,94.53,5.1,mb,70,77,6.363,0.69,us,us6000ucd6,2026-11-20T18:11:13.040Z,"32 km NE of Port-Olry, Vanuatu",earthquake,9.69,7.314,0.072,62,reviewed,us,us
+2026-11-20T14:16:15.225Z,-31.7842,-72.1485,10,4.7,mb,37,141,1.031,0.97,us,us6000uc9c,2026-11-20T14:54:07.040Z,"94 km W of Illapel, Chile",earthquake,3.52,1.891,0.138,16,reviewed,us,us
+2026-11-20T13:09:04.057Z,5.4441,125.2986,73.392,5.1,mb,61,73,1.639,1.16,us,us6000uc96,2026-11-21T02:00:55.117Z,"15 km SSW of Balangonan, Philippines",earthquake,9.74,7.858,0.071,64,reviewed,us,us
+2026-11-20T10:48:44.362Z,-24.6606,171.1906,10,4.7,mb,24,121,3.99,0.52,us,us6000uc8k,2026-11-20T11:16:24.040Z,"southeast of the Loyalty Islands",earthquake,7.38,1.684,0.137,16,reviewed,us,us
+2026-11-20T10:30:01.069Z,-24.7463,171.4327,10,5,mww,35,133,4.223,1.01,us,us6000uc8g,2026-11-20T10:47:31.040Z,"southeast of the Loyalty Islands",earthquake,9.63,1.904,0.062,25,reviewed,us,us
+2026-11-20T10:16:14.294Z,36.4406,22.082,41.976,4.6,mb,86,152,0.748,0.81,us,us6000uc8d,2026-11-20T11:58:03.040Z,"40 km SSE of Koróni, Greece",earthquake,6.19,7.283,0.069,62,reviewed,us,us
+2026-11-20T08:44:11.644Z,9.7949,57.7485,10,5.4,mww,44,111,15.138,0.64,us,us6000uc82,2026-11-21T08:50:54.704Z,"Carlsberg Ridge",earthquake,12.01,1.904,0.093,11,reviewed,us,us
+2026-11-20T08:42:54.187Z,9.7529,57.8408,10,4.7,mb,26,123,15.189,0.69,us,us6000uc81,2026-11-20T09:11:03.040Z,"Carlsberg Ridge",earthquake,13.88,1.937,0.133,17,reviewed,us,us
+2026-11-20T06:49:16.340Z,36.607166666667,-121.20833333333,6.44,4.98,mw,91,55,0.03992,0.13,nc,nc75468702,2026-11-22T06:59:24.844Z,"10 km NW of Pinnacles, CA",earthquake,0.13,0.32,,47,reviewed,nc,nc
+2026-11-20T05:17:45.106Z,-5.219,145.2974,97.583,4.9,mb,21,110,3.772,0.97,us,us6000uc6c,2026-11-20T06:27:34.186Z,"54 km W of Madang, Papua New Guinea",earthquake,10.42,8.855,0.128,19,reviewed,us,us
+2026-11-20T02:57:18.070Z,-31.4302,-69.1883,113.86,4.8,mb,59,56,0.457,0.9,us,us6000uc5s,2026-11-21T00:12:23.662Z,"24 km ESE of Calingasta, Argentina",earthquake,5.27,4.022,0.043,168,reviewed,us,us
+2026-11-20T00:49:14.102Z,-24.6996,171.2326,10,5.6,mww,103,27,4.042,1.05,us,us6000uc4v,2026-11-21T00:55:01.700Z,"southeast of the Loyalty Islands",earthquake,7.49,1.075,0.048,41,reviewed,us,us
+2026-11-19T21:49:33.219Z,-6.0263,130.6505,124.788,4.5,mb,47,100,6.791,0.69,us,us6000uc3v,2026-11-20T02:02:19.040Z,"236 km W of Tual, Indonesia",earthquake,14.14,8.594,0.088,39,reviewed,us,us
+2026-11-19T20:07:49.383Z,-55.0035,-33.5069,10,5.3,mb,64,63,1.877,0.43,us,us6000uc2q,2026-11-19T20:22:23.040Z,"South Georgia Island region",earthquake,9.55,1.868,0.06,92,reviewed,us,us
+2026-11-19T20:07:09.754Z,-9.1894,-109.9127,10,5,mb,82,165,31.2,0.5,us,us6000uc2t,2026-11-19T20:27:09.040Z,"central East Pacific Rise",earthquake,16.71,1.945,0.042,177,reviewed,us,us
+2026-11-19T18:41:19.631Z,27.9346,102.1326,10,4.9,mb,90,49,6.846,0.88,us,us6000uc26,2026-11-19T20:49:28.040Z,"13 km WNW of Xichang, China",earthquake,8.74,1.808,0.068,67,reviewed,us,us
+2026-11-19T18:09:46.530Z,-31.8465,-72.1843,10,5.1,mww,49,95,1.047,1.03,us,us6000uc1x,2026-11-19T18:42:26.040Z,"99 km WSW of Illapel, Chile",earthquake,3.97,1.927,0.073,18,reviewed,us,us
+2026-11-19T13:05:22.466Z,51.6797,-174.66,46.052,4.9,mb,61,145,0.596,0.76,us,us6000ubzm,2026-11-19T22:29:23.459Z,"65 km SSW of Atka, Alaska",earthquake,3.41,6.661,0.056,102,reviewed,us,us
+2026-11-19T13:04:33.345Z,-55.596,-28.3028,35,4.7,mb,24,106,4.899,0.66,us,us6000ubzn,2026-11-20T19:19:01.040Z,"South Sandwich Islands region",earthquake,7.53,1.918,0.117,23,reviewed,us,us
+2026-11-19T10:53:07.767Z,-4.2965,151.8945,194.803,5,mb,57,48,0.285,0.71,us,us6000ubz1,2026-11-19T11:07:50.040Z,"31 km WSW of Rabaul, Papua New Guinea",earthquake,9.21,6,0.081,50,reviewed,us,us
+2026-11-19T09:08:13.359Z,-15.3841,-76.0248,10,4.7,mb,37,160,3.468,1.23,us,us6000ubyt,2026-11-19T10:58:51.040Z,"92 km W of San Juan, Peru",earthquake,9.94,1.951,0.108,26,reviewed,us,us
+2026-11-19T05:49:26.623Z,-2.4019,-79.8204,69.493,4.8,mww,84,127,0.341,1.06,us,us6000uby4,2026-11-19T12:26:20.997Z,"23 km SSE of Guayaquil, Ecuador",earthquake,6.23,6.85,0.083,14,reviewed,us,us
+2026-11-19T02:11:23.115Z,-5.5431,35.0812,10,4.9,mb,40,97,4.328,1.22,us,us6000ubxg,2026-11-19T03:33:43.143Z,"36 km NNE of Kilimatinde, Tanzania",earthquake,12.79,1.885,0.1,31,reviewed,us,us
+2026-11-19T01:34:48.394Z,0.5027,96.6318,10,5.2,mww,105,39,6.222,0.66,us,us6000ubxb,2026-11-19T05:07:40.970Z,"130 km W of Teluk Dalam, Indonesia",earthquake,10.48,1.781,0.075,17,reviewed,us,us
+2026-11-19T01:29:33.145Z,-5.5109,35.0903,10,4.8,mww,51,121,4.298,0.87,us,us6000ubxa,2026-11-19T05:37:22.748Z,"40 km NNE of Kilimatinde, Tanzania",earthquake,7.79,1.864,0.11,8,reviewed,us,us
+2026-11-18T22:06:52.958Z,15.9616,-95.4267,35,4.8,mb,76,139,3.178,0.99,us,us6000ubwa,2026-11-19T00:55:47.040Z,"11 km SSW of Santa Gertrudis Miramar, Mexico",earthquake,8.4,1.926,0.073,57,reviewed,us,us
+2026-11-18T21:28:47.088Z,51.3379,172.8596,10,5.2,mww,105,93,3.61,0.59,us,us6000ubw3,2026-11-21T21:38:49.758Z,"169 km S of Attu Station, Alaska",earthquake,9.85,1.807,0.075,17,reviewed,us,us
+2026-11-18T20:38:39.129Z,-2.9421,146.4693,16.856,4.7,mb,34,49,1.268,0.61,us,us6000ubvu,2026-11-18T22:17:22.040Z,"134 km SW of Lorengau, Papua New Guinea",earthquake,8.83,4.132,0.117,25,reviewed,us,us
+2026-11-18T19:21:15.136Z,-57.9547,-146.5262,10,5.2,mb,54,62,25.275,0.84,us,us6000uc01,2026-11-19T17:22:59.040Z,"Pacific-Antarctic Ridge",earthquake,13.26,1.795,0.088,43,reviewed,us,us
+2026-11-18T19:14:23.203Z,-57.5192,-146.8744,10,6,mww,144,31,23.132,0.77,us,us7000tz37,2026-11-19T19:23:11.741Z,"Pacific-Antarctic Ridge",earthquake,11.46,1.709,0.055,32,reviewed,us,us
+2026-11-18T18:46:53.085Z,-21.41,-68.2976,129.419,4.5,mb,53,61,0.959,0.76,us,us7000tz33,2026-11-19T18:17:35.040Z,"20 km SSW of Ollagüe, Chile",earthquake,6.05,6.876,0.093,34,reviewed,us,us
+2026-11-18T18:08:01.097Z,-5.4134,35.082,10,4.8,mww,105,28,4.234,0.89,us,us7000tz2w,2026-11-19T17:43:26.596Z,"46 km SE of Ikungi, Tanzania",earthquake,8.47,1.832,0.103,9,reviewed,us,us
+2026-11-18T17:22:23.428Z,32.2798,130.4667,10,5.3,mww,157,74,0.769,0.62,us,us7000tz1n,2026-11-21T19:33:22.134Z,"4 km N of Tsunagi, Japan",earthquake,5.29,1.753,0.048,41,reviewed,us,us
+2026-11-18T16:06:51.220Z,12.0918,143.9927,10,5.3,mb,111,55,3.579,0.65,us,us7000tz1a,2026-11-22T16:16:57.453Z,"149 km SSW of Merizo Village, Guam",earthquake,9.52,1.856,0.051,132,reviewed,us,us
+2026-11-18T11:10:57.037Z,-39.6909,-91.5033,10,4.9,mb,44,223,14.356,0.42,us,us7000tyza,2026-11-18T11:48:21.040Z,"West Chile Rise",earthquake,15.89,1.996,0.082,46,reviewed,us,us
+2026-11-18T09:37:00.617Z,38.7192,137.8725,10,5.2,mb,121,96,2.186,0.62,us,us7000tyyw,2026-11-18T10:26:08.189Z,"86 km NW of Ryōtsu-minato, Japan",earthquake,6.88,1.846,0.027,465,reviewed,us,us
+2026-11-18T06:07:42.780Z,-15.1438,-75.9238,21.895,5.9,mww,82,131,3.262,0.97,us,us7000tyy8,2026-11-19T06:16:03.133Z,"85 km WNW of San Juan, Peru",earthquake,8.71,5.366,0.046,45,reviewed,us,us
+2026-11-18T05:25:43.280Z,0.4346,-103.0838,10,5.2,mb,53,197,17.591,1.05,us,us7000tyxz,2026-11-18T05:38:36.040Z,"Galapagos Triple Junction region",earthquake,9.83,1.934,0.029,400,reviewed,us,us
+2026-11-18T05:24:55.060Z,-8.0301,120.6485,10,4.8,mb,26,105,3.126,1.25,us,us7000tyy2,2026-11-18T05:59:49.040Z,"67 km NNE of Ruteng, Indonesia",earthquake,7.18,1.899,0.125,20,reviewed,us,us
+2026-11-18T04:41:32.015Z,-8.2501,120.5285,10,5.8,mww,80,50,3.306,1.36,us,us7000tyxi,2026-11-19T04:48:29.025Z,"40 km N of Ruteng, Indonesia",earthquake,8.39,1.842,0.075,17,reviewed,us,us
+2026-11-18T04:21:35.658Z,-8.151,120.6489,10,5.2,mb,40,87,3.241,1.04,us,us7000tyxc,2026-11-18T06:20:56.413Z,"54 km NNE of Ruteng, Indonesia",earthquake,10.97,1.878,0.1,33,reviewed,us,us
+2026-11-18T03:42:34.269Z,-5.7009,146.5479,52.291,5.8,mww,65,29,3.724,0.85,us,us7000tyx2,2026-11-19T05:22:42.278Z,"99 km ESE of Madang, Papua New Guinea",earthquake,7.6,6.738,0.062,25,reviewed,us,us
+2026-11-18T03:23:58.023Z,-2.9907,136.6576,10,4.8,mb,38,73,10.739,1.04,us,us7000tywx,2026-11-18T03:42:34.040Z,"134 km ENE of Nabire, Indonesia",earthquake,5.71,1.896,0.112,25,reviewed,us,us
+2026-11-18T02:22:56.671Z,12.1387,143.8866,10,5.8,mww,92,38,3.591,1.1,us,us7000tywi,2026-11-22T02:32:59.310Z,"150 km SW of Merizo Village, Guam",earthquake,9.25,1.854,0.103,9,reviewed,us,us
+2026-11-18T00:48:56.305Z,45.6816,26.4521,132.362,5.3,mww,96,39,2.144,0.58,us,us7000tyw8,2026-11-21T18:44:11.529Z,"17 km ESE of Comandău, Romania",earthquake,8.67,5.375,0.04,60,reviewed,us,us
+2026-11-18T00:46:31.418Z,39.1912,71.5875,10,5.3,mb,45,99,0.33,0.6,us,us7000tyw6,2026-11-18T05:05:20.040Z,"7 km SE of Karakenja, Tajikistan",earthquake,6.79,1.857,0.076,58,reviewed,us,us
+2026-11-17T23:25:33.527Z,13.022,57.6884,10,4.5,mb,37,112,11.943,0.55,us,us7000tyvt,2026-11-18T04:20:39.040Z,"Owen Fracture Zone region",earthquake,8.64,1.93,0.101,29,reviewed,us,us
+2026-11-17T22:52:05.954Z,8.868,40.0032,10,4.6,mb,32,101,3.852,0.72,us,us7000tyyp,2026-11-18T22:00:07.040Z,"10 km ESE of Metahāra, Ethiopia",earthquake,10.59,1.928,0.119,21,reviewed,us,us
+2026-11-17T18:15:19.134Z,-17.5637,168.1379,10,4.5,mb,27,181,4.701,1.01,us,us7000tytz,2026-11-17T21:28:00.042Z,"26 km NW of Port-Vila, Vanuatu",earthquake,12.98,1.884,0.14,15,reviewed,us,us
+2026-11-17T16:35:58.497Z,-1.6653,149.8973,10,4.8,mb,68,95,2.557,0.89,us,us7000tyt9,2026-11-17T19:30:33.040Z,"141 km NW of Kavieng, Papua New Guinea",earthquake,9.43,1.842,0.068,66,reviewed,us,us
+2026-11-17T15:49:27.642Z,51.712,158.4777,83.167,4.9,mb,112,79,1.478,0.96,us,us7000tyt4,2026-11-17T17:02:28.040Z,"135 km S of Vilyuchinsk, Russia",earthquake,9.5,6.428,0.05,123,reviewed,us,us
+2026-11-17T15:48:48.868Z,51.9624,157.7885,87.3,4.9,mb,110,161,1.149,0.74,us,us7000tyt3,2026-11-17T17:18:38.040Z,"102 km ENE of Ozernovskiy, Russia",earthquake,10.5,7.23,0.055,104,reviewed,us,us
+2026-11-17T14:20:36.814Z,-32.3057,179.8423,337.077,5.2,mww,118,54,5.394,1.03,us,us7000tysq,2026-11-17T14:40:21.040Z,"south of the Kermadec Islands",earthquake,9.88,5.691,0.089,12,reviewed,us,us
+2026-11-17T12:26:16.641Z,-10.2678,149.5845,10,4.5,mb,21,163,2.539,0.6,us,us7000tysa,2026-11-17T13:11:13.040Z,"95 km W of Alotau, Papua New Guinea",earthquake,10.84,1.938,0.151,13,reviewed,us,us
+2026-11-17T11:12:59.760Z,13.4806,144.6211,106.835,4.5,mb,64,132,2.08,0.51,us,us7000tysm,2026-11-18T02:47:04.010Z,"8 km WNW of Piti Village, Guam",earthquake,13.8,7.686,0.072,57,reviewed,us,us
+2026-11-17T10:32:58.639Z,40.6353,143.7461,26.644,4.9,mb,63,103,1.448,0.46,us,us7000tyrw,2026-11-17T11:02:25.040Z,"173 km ENE of Noda, Japan",earthquake,6.75,5.418,0.081,48,reviewed,us,us
+2026-11-17T10:30:48.773Z,-43.0226,171.805,14.237,4.9,mb,53,45,0.348,0.81,us,us7000tyrv,2026-11-18T18:30:15.577Z,"43 km NW of Oxford, New Zealand",earthquake,3.13,4.656,0.116,23,reviewed,us,us
+2026-11-17T03:52:32.360Z,-15.005,167.3139,126.959,4.9,mb,50,114,6.223,0.82,us,us7000tyqi,2026-11-17T04:08:55.040Z,"26 km E of Port-Olry, Vanuatu",earthquake,12.94,6.999,0.099,32,reviewed,us,us
+2026-11-17T02:00:17.654Z,-11.5293,162.5497,10,5,mb,35,37,3.296,0.99,us,us7000tyq5,2026-11-17T02:22:42.040Z,"137 km SSE of Kirakira, Solomon Islands",earthquake,6.96,1.834,0.108,27,reviewed,us,us
+2026-11-16T22:21:25.970Z,13.1425,50.7721,10,4.6,mb,28,105,7.908,0.44,us,us7000tyny,2026-11-18T01:52:55.040Z,"130 km N of Caluula, Somalia",earthquake,8.29,1.883,0.129,18,reviewed,us,us
+2026-11-16T21:55:58.036Z,-20.8029,169.9015,114.74,4.7,mb,26,117,2.908,0.83,us,us7000tyns,2026-11-18T01:22:35.040Z,"153 km SSE of Isangel, Vanuatu",earthquake,11.66,8.948,0.112,24,reviewed,us,us
+2026-11-16T21:11:20.488Z,-6.0208,131.4593,68,6.6,mww,133,21,6.788,0.64,us,us7000tymu,2026-11-20T00:45:09.997Z,"149 km WSW of Tual, Indonesia",earthquake,8.91,1.855,0.045,47,reviewed,us,us
+2026-11-16T19:44:54.003Z,-15.0591,-76.0946,10,4.5,mb,23,161,3.138,1.36,us,us7000tyme,2026-11-20T22:33:42.040Z,"103 km WSW of Changuillo, Peru",earthquake,4.61,1.963,0.163,11,reviewed,us,us
+2026-11-16T19:33:00.666Z,-1.7205,149.8061,10,4.6,mb,25,110,2.459,0.67,us,us7000tymc,2026-11-16T22:39:15.040Z,"144 km NW of Kavieng, Papua New Guinea",earthquake,9.91,1.89,0.122,20,reviewed,us,us
+2026-11-16T19:26:34.776Z,-14.9779,-75.8684,10,4.7,mb,16,160,3.12,0.62,us,us7000tym8,2026-11-16T22:31:25.040Z,"77 km WSW of Changuillo, Peru",earthquake,15.8,1.797,0.142,15,reviewed,us,us
+2026-11-16T16:23:18.453Z,-14.8364,-75.4229,39.085,4.8,mb,36,112,3.151,1.16,us,us7000tykk,2026-11-16T18:18:13.588Z,"28 km SW of Changuillo, Peru",earthquake,10.95,8.318,0.118,22,reviewed,us,us
+2026-11-16T16:16:45.265Z,-15.0306,-76.0259,10,5.4,mww,64,139,3.127,1.14,us,us7000tykh,2026-11-17T16:23:30.166Z,"95 km WSW of Changuillo, Peru",earthquake,9.84,1.892,0.071,19,reviewed,us,us
+2026-11-16T13:32:25.974Z,26.8491,129.6312,10,4.6,mb,40,94,1.214,0.94,us,us7000tyjz,2026-11-16T15:29:06.040Z,"113 km ESE of Wadomari, Japan",earthquake,6.02,1.867,0.107,26,reviewed,us,us
+2026-11-16T13:30:33.980Z,13.474,50.742,10,4.8,mb,65,45,7.948,0.72,us,us7000tyjy,2026-11-16T15:20:19.040Z,"166 km N of Caluula, Somalia",earthquake,9.9,1.809,0.078,51,reviewed,us,us
+2026-11-16T13:25:21.731Z,49.9837,155.9172,85.011,4.5,mb,87,122,3.321,0.64,us,us7000tyjx,2026-11-16T15:06:45.040Z,"78 km S of Severo-Kuril’sk, Russia",earthquake,10.33,7.004,0.058,87,reviewed,us,us
+2026-11-16T07:14:14.483Z,4.7842,125.4267,10,5,mb,51,104,2.275,0.43,us,us7000tyil,2026-11-16T07:55:37.040Z,"68 km S of Sarangani, Philippines",earthquake,10.81,1.868,0.098,33,reviewed,us,us
+2026-11-16T04:24:11.718Z,37.3664,136.7444,273.644,5.4,mww,152,66,1.428,0.59,us,us7000tyhr,2026-11-17T04:33:32.722Z,"20 km NW of Anamizu, Japan",earthquake,7.51,4.453,0.073,18,reviewed,us,us
+2026-11-15T22:38:19.154Z,52.4937,160.494,10,4.8,mb,29,138,1.805,0.7,us,us7000tygk,2026-11-15T23:02:53.040Z,"141 km ESE of Petropavlovsk-Kamchatsky, Russia",earthquake,11.56,1.92,0.107,27,reviewed,us,us
+2026-11-15T21:37:21.082Z,36.4657,70.9205,191.363,4.9,mww,67,56,2.431,0.78,us,us7000tyga,2026-11-15T22:16:18.040Z,"44 km S of Jurm, Afghanistan",earthquake,8.12,6.374,0.11,8,reviewed,us,us
+2026-11-15T20:51:56.298Z,-5.9449,128.7523,305.989,5,mb,90,41,7.246,0.75,us,us7000tyg6,2026-11-15T21:09:03.040Z,"256 km SSE of Ambon, Indonesia",earthquake,9.05,7.524,0.051,124,reviewed,us,us
